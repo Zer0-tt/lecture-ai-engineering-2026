@@ -88,8 +88,14 @@ REPORT RequestId: 1b04bb37-b384-44b8-b41b-16e25fb7fc31    Duration: 2515.20 ms  
 - どこまで進んだか：基礎
 - やったこと：
 - 基礎の記録（動作・公開範囲・構成・月額試算。実装・発展1・発展2 は下の欄に書きます）：
-- AI ツールを使った箇所と、自分で確かめた範囲：
-- 気づき・疑問：
+動作
+2026-12-14T07:40:18.992000+00:00 2026/12/14/[$LATEST]014bb222e3bb47c590026b4ce0f067d5 Using model: us.amazon.nova-lite-v1:0
+2026-12-14T07:40:19.789000+00:00 2026/12/14/[$LATEST]014bb222e3bb47c590026b4ce0f067d5 Bedrock response: {"output": {"message": {"content": [{"text": "こんにちは！今日はどのようなお手伝いができますか？何か質問や話したいことがありましたら、遠慮なく教えてくださいね。元気で過ごせていますか？"}], "role": "assistant"}}, "stopReason": "end_turn", "usage": {"inputTokens": 2, "outputTokens": 40, "totalTokens": 42, "cacheReadInputTokenCount": 0, "cacheWriteInputTokenCount": 0}}
+2026-12-14T07:40:19.793000+00:00 2026/12/14/[$LATEST]014bb222e3bb47c590026b4ce0f067d5 REPORT RequestId: 1b04bb37-b384-44b8-b41b-16e25fb7fc31    Duration: 2515.20 ms      Billed Duration: 2792 ms        Memory Size: 128 MB     Max Memory Used: 90 MB  Init Duration: 276.13 ms
+
+公開範囲：許可したアドレスしか使えない、ログインしない状態では質問送信や保護されたAPIの利用ができない
+- AI ツールを使った箇所と、自分で確かめた範囲：0.6480ドル
+- 気づき・疑問：モデルが大きくなれば料金も総じて上がる
 
 ### 実装 の記録
 
